@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HG.RAHMANI | Rhythm &amp; Logic</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&amp;family=Hanken+Grotesk:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#121414",
+                    "tertiary-fixed-dim": "#bdc2ff",
+                    "surface-bright": "#37393a",
+                    "on-tertiary": "#1c257a",
+                    "surface": "#121414",
+                    "outline-variant": "#444748",
+                    "surface-container-low": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#353e92",
+                    "secondary": "#ffb692",
+                    "highlight-yellow": "#FBCB46",
+                    "inverse-surface": "#e2e2e2",
+                    "energy-orange": "#E66E26",
+                    "surface-container": "#1e2020",
+                    "on-primary-container": "#7c7b7a",
+                    "on-secondary": "#552000",
+                    "surface-charcoal": "#1A1A1A",
+                    "secondary-fixed-dim": "#ffb692",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-secondary-fixed-variant": "#793100",
+                    "surface-container-lowest": "#0c0f0f",
+                    "primary-fixed": "#e5e2e1",
+                    "on-primary": "#313030",
+                    "surface-dim": "#121414",
+                    "secondary-container": "#be5102",
+                    "on-tertiary-fixed": "#000766",
+                    "primary-container": "#0e0e0e",
+                    "surface-container-high": "#282a2b",
+                    "surface-tint": "#c9c6c5",
+                    "tertiary": "#bdc2ff",
+                    "surface-variant": "#333535",
+                    "surface-container-highest": "#333535",
+                    "tertiary-container": "#000340",
+                    "secondary-fixed": "#ffdbcb",
+                    "error-container": "#93000a",
+                    "on-surface": "#e2e2e2",
+                    "on-tertiary-container": "#6b74cb",
+                    "tertiary-fixed": "#dfe0ff",
+                    "on-error": "#690005",
+                    "electric-purple": "#2E378B",
+                    "on-secondary-container": "#fff7f4",
+                    "on-background": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed": "#341100",
+                    "inverse-on-surface": "#2f3131",
+                    "outline": "#8e9192",
+                    "on-surface-variant": "#c4c7c7",
+                    "primary": "#c9c6c5",
+                    "on-primary-fixed": "#1c1b1b",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "inverse-primary": "#5f5e5e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "section-gap": "160px",
+                    "unit": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "label-code": ["JetBrains Mono"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "headline-lg": ["Syne"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Syne"],
+                    "headline-xl": ["Syne"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Syne"]
+            },
+            "fontSize": {
+                    "label-code": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "label-caps": ["12px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-xl": ["80px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .kinetic-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #121414; }
+        ::-webkit-scrollbar-thumb { background: #E66E26; border-radius: 10px; }
+        
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        .image-reveal {
+            clip-path: inset(0 0 100% 0);
+            animation: reveal 1.2s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+        }
+        @keyframes reveal {
+            to { clip-path: inset(0 0 0 0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-energy-orange selection:text-white font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-white/10 h-20 flex justify-between items-center px-10 md:px-20">
+<div class="font-headline-md text-headline-md font-bold text-energy-orange">HG.RAHMANI</div>
+<div class="hidden md:flex gap-12">
+<a class="font-label-caps text-label-caps text-energy-orange font-bold border-b-2 border-energy-orange pb-1 hover:text-energy-orange transition-colors duration-300" href="#">Work</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-energy-orange transition-colors duration-300" href="#">Dance</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-energy-orange transition-colors duration-300" href="#">About</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-energy-orange transition-colors duration-300" href="#">Learning</a>
+</div>
+<button class="bg-energy-orange text-background px-8 py-3 font-label-caps text-label-caps hover:scale-105 transition-transform duration-200">
+            Hire Me
+        </button>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-end pb-32 px-10 md:px-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-50" data-alt="A professional full-length shot of a female dancer in a dynamic mid-air pose against a minimalist black studio background. The lighting is dramatic and high-contrast, highlighting the muscular tension and movement with warm orange rim lights and deep shadows. The overall aesthetic is sophisticated, dark, and energetic, perfectly blending athletic performance with artistic elegance in a high-key professional photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm00vMGzUotqGkO3C6R8TdhZVI1hjkVa_lyIwgWseZJiGDlVFUIVMLfdDPGEPG8SafapowuNf_IBTQJ8HtcI6LMsXOnZyGEKVu2_0-NZNFReJmbVl8z8cM4sLZf_TQwyoh0ebpIlO_aeUUNtzH08aBX7HDrjmrwFV5CkxkYXwwDvpPjWA81aD-42d7efyWygrOzk7hl_vwiyXuI_8pnAfUF5d0s0jWzjZ_x3Y_LqUL-Ibcb87qw-L5KA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-5xl">
+<p class="font-label-code text-label-code text-energy-orange mb-6 tracking-[0.2em] uppercase">Based in Yogyakarta, Indonesia</p>
+<h1 class="font-headline-xl text-headline-xl md:text-headline-xl text-white leading-tight mb-8">
+                    Hosiana Gita Rahmani <br/>
+<span class="text-on-surface-variant">— Professional Dancer &amp; Aspiring Developer</span>
+</h1>
+<div class="flex gap-6">
+<button class="bg-energy-orange text-background px-10 py-5 font-headline-md text-headline-md font-bold kinetic-hover">View Portfolio</button>
+<button class="border border-white/20 px-10 py-5 font-headline-md text-headline-md font-bold kinetic-hover backdrop-blur-sm">Let's Talk</button>
+</div>
+</div>
+<!-- Dynamic Element: Shader Placeholder -->
+<div class="absolute bottom-10 right-10 w-64 h-64 opacity-40">
+
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-section-gap px-10 md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[3/4] border border-white/10 p-4">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A cinematic portrait of a young woman at SMA Stella Duce 1 Yogyakarta, blending a scholarly environment with a creative aura. She is sitting in a minimalist modern library with code reflected on a glass surface in the foreground. The lighting is cool-toned with sharp orange accents, conveying a sense of disciplined intelligence and artistic passion. Dark mode aesthetic with high contrast and deep blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwJZjtdYvOiQmt18Aq75UCLSGg0aDNuTMPemzTZZHfue2T0mPVKrJ_0I5hG1Nr00HbDOg1hc5ElngrsJHkQKqg-tgs816hDCXkbZhk1vc9y3mJiHorUolm9pWm_5c9FiDUqpLLxssGgkRsTdZAfzxXcwK5zYdnhQ_LfqmoT2_Ru-x6QNuZ1CCWugqBU-6_Qx0DKSrDFgc4yKPua-blOLk5SW3XmuKGuvH5gOtObr1wSxyOKzRSyH7viw"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-energy-orange text-background p-8 font-headline-md font-bold w-48 h-48 flex items-center justify-center leading-tight">
+                    EST. 200X
+                </div>
+</div>
+<div class="md:col-span-6 md:col-start-7">
+<span class="font-label-code text-label-code text-energy-orange">01 // THE ARCHITECTURE OF MOVEMENT</span>
+<h2 class="font-headline-lg text-headline-lg mt-6 mb-10">Where Discipline <br/>Meets Logic.</h2>
+<div class="space-y-6 font-body-lg text-body-lg text-on-surface-variant">
+<p>
+                        Currently cultivating my academic foundation at <span class="text-white font-bold">SMA Stella Duce 1 Yogyakarta</span>, following my formative years at SD &amp; SMP Cahaya Harapan. My journey is one of dualities—bridging the visceral energy of dance with the structured precision of code.
+                    </p>
+<p>
+                        To me, a choreography is a sequence of functions, and a software architecture is a rhythmic flow of data. I leverage the discipline of professional dance—the focus, the spatial awareness, the endless repetition for perfection—and apply it to the logical challenges of modern web development.
+                    </p>
+</div>
+<div class="mt-12 flex flex-wrap gap-4">
+<div class="border border-white/10 px-6 py-3 font-label-code text-label-code text-white">#DANCE_PERFORMANCE</div>
+<div class="border border-white/10 px-6 py-3 font-label-code text-label-code text-white">#CS_STUDENT</div>
+<div class="border border-white/10 px-6 py-3 font-label-code text-label-code text-white">#LOGIC_FLOW</div>
+</div>
+</div>
+</section>
+<!-- Hobbies & Interests: Bento Grid -->
+<section class="py-section-gap px-10 md:px-margin-desktop bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20">
+<div>
+<span class="font-label-code text-label-code text-energy-orange">02 // OFF-STAGE &amp; OFF-SCREEN</span>
+<h2 class="font-headline-lg text-headline-lg mt-4">The Rhythm of Life</h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-xs md:text-right">Diverse interests that keep the creative spark alive and the body in peak performance.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[800px]">
+<!-- Dance Card -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden bg-surface-charcoal border border-white/5">
+<img class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-110 group-hover:opacity-100 transition-all duration-700" data-alt="A high-action photograph of a female athlete performing a contemporary dance leap. The background is a dark, atmospheric studio with smoke caught in spotlights. The lighting is theatrical, using orange and purple hues to create depth. The style is sharp, cinematic, and professional, capturing the intensity of physical expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9FaxwnsP4uKrYnADzTnNmuIYADYyPvcfJPcOEBKaU66-hl5HZ4RM-qabn7q1WKK6oCIKi3aQGo8rA8D8ZYlg59f8ABrtKsFvwj1F32ZfaNVPbwnhMeg56FMeIVerHXLYWJiXEaPnaNlMGZuRDZxORL1VTflQ8ax_O0xHNIM5AgbbfwFbui-ien3_RI4PttqCjy_VSIFVE_bl-OdKsrMqQLnEXsy0uV7SkwBZO_aQwrz9YMQuxivk_Zg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-80"></div>
+<div class="absolute bottom-10 left-10">
+<h3 class="font-headline-md text-headline-md text-white mb-2">Contemporary Dance</h3>
+<p class="font-label-code text-label-code text-energy-orange">PROFESSIONAL LEVEL</p>
+</div>
+</div>
+<!-- Badminton Card -->
+<div class="md:col-span-2 relative group overflow-hidden bg-surface-charcoal border border-white/5">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-70 transition-all" data-alt="A focused close-up of a badminton racket hitting a shuttlecock mid-air. The scene is shot with a shallow depth of field, blurring a dark court background. High-speed photography captures the moment of impact with sharp clarity. The color palette features deep greys and vibrant orange highlights on the racket strings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYOn2jGrxMVhPKE-o4N9BtubM3G1m3lz95b58epjN8pDuTvikL7_xNzkLCs6cqcZwfMGNbbPzbQxSfGnrvD3fMAGOUP7nxtBlk6xE8SRzCuiHZ7cPwnk1KPFQgPOw8xWuCSgU9wmvvwCOwVPOJn_MkEzMeLppGfBdSxkrVEUalkWrGHvNQKBCp8Sw_HHR-0rMS2_P-IWInTSRO7jNd72y8mX3zc6p-L6pl6Y0WuB4VaN_YeyhUVX3scQ"/>
+<div class="absolute inset-0 flex items-center justify-center p-10">
+<div class="text-center z-10">
+<h3 class="font-headline-md text-headline-md text-white mb-2">Badminton</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Agility &amp; Precision</p>
+</div>
+</div>
+</div>
+<!-- Music Card -->
+<div class="md:col-span-2 relative group overflow-hidden bg-surface-charcoal border border-white/5">
+<div class="absolute inset-0 p-10 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-energy-orange text-4xl">graphic_eq</span>
+<span class="font-label-code text-label-code text-white opacity-40">NOW PLAYING: CHOREO_MIX_01.MP3</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-white mb-2">Soundscapes</h3>
+<p class="font-body-md text-on-surface-variant">Curating the soundtracks for both dance performances and deep coding sessions.</p>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-energy-orange/30">
+<div class="h-full bg-energy-orange w-[65%]" id="music-progress"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Journey Slider -->
+<section class="py-section-gap overflow-hidden">
+<div class="px-10 md:px-margin-desktop mb-20 flex justify-between items-center">
+<div>
+<span class="font-label-code text-label-code text-energy-orange">03 // THE DEVELOPMENT LOG</span>
+<h2 class="font-headline-lg text-headline-lg mt-4">Growth in Pixels</h2>
+</div>
+<div class="flex gap-4">
+<button class="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-background transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-16 h-16 rounded-full border border-white/10 flex items-center justify-center bg-energy-orange text-background">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 px-10 md:px-margin-desktop overflow-x-auto no-scrollbar pb-10">
+<!-- Learning Card 1 -->
+<div class="min-w-[400px] bg-surface-charcoal p-10 border border-white/5 kinetic-hover">
+<div class="h-48 w-full bg-background mb-8 flex items-center justify-center relative group">
+<div class="font-label-code text-energy-orange text-xl opacity-20 group-hover:opacity-100 transition-opacity">
+                            &lt;header&gt;<br/>
+                              &lt;nav&gt;...&lt;/nav&gt;<br/>
+                            &lt;/header&gt;
+                        </div>
+<div class="absolute top-4 right-4 bg-energy-orange text-background px-3 py-1 text-label-caps">HTML5</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-white mb-4">Semantic Foundations</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Mastering the skeleton of the web. Understanding accessibility and clean document hierarchy.</p>
+<div class="w-full bg-white/5 h-1 rounded-full overflow-hidden">
+<div class="bg-energy-orange h-full w-[90%]"></div>
+</div>
+<div class="mt-4 flex justify-between font-label-code text-label-code">
+<span>PROFICIENCY</span>
+<span class="text-energy-orange">90%</span>
+</div>
+</div>
+<!-- Learning Card 2 -->
+<div class="min-w-[400px] bg-surface-charcoal p-10 border border-white/5 kinetic-hover">
+<div class="h-48 w-full bg-background mb-8 flex items-center justify-center relative group">
+<div class="text-electric-purple text-xl opacity-20 group-hover:opacity-100 transition-opacity">
+                            .dance-pose {<br/>
+                              display: flex;<br/>
+                              transition: 0.5s;<br/>
+                            }
+                        </div>
+<div class="absolute top-4 right-4 bg-electric-purple text-white px-3 py-1 text-label-caps">CSS3</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-white mb-4">The Style Layer</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Learning the artistry of styling. Flexbox, Grid, and the nuances of responsive layouts.</p>
+<div class="w-full bg-white/5 h-1 rounded-full overflow-hidden">
+<div class="bg-electric-purple h-full w-[75%]"></div>
+</div>
+<div class="mt-4 flex justify-between font-label-code text-label-code">
+<span>PROFICIENCY</span>
+<span class="text-electric-purple">75%</span>
+</div>
+</div>
+<!-- Learning Card 3 -->
+<div class="min-w-[400px] bg-surface-charcoal p-10 border border-white/5 kinetic-hover">
+<div class="h-48 w-full mb-8 relative">
+<img class="w-full h-full object-cover grayscale opacity-50 group-hover:opacity-100 transition-all" data-alt="A professional certificate layout on a screen, with gold seals and elegant typography. The image is stylized with a tech overlay, showing achievement in web development. Dark background with vibrant orange glowing edges to match the portfolio's energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjB2okyqBU14GGNzdbtNofQQSYGAt3UaGRYV40PWYX5brJKr4KikykqCJDH_0rk46tUEhRsbiYUWgxyTK-cbqtc5K8yztnVYHAwVBInEU0cksLd1R2BsiWsPGOT7f_jlgvAgLNWCW-_DpIdOw-qQCqPpXfCZ-CS_O_VuYsdRpmleaZhxWdbe7fGUHwAJZJr68UVQ5weDZrcZm8KacKDQahOGDNmqedUBm6CT87zL_NWYFwNaLrBm9dlw"/>
+</div>
+<h4 class="font-headline-md text-headline-md text-white mb-4">Milestone Achieved</h4>
+<p class="font-body-md text-on-surface-variant mb-6">Completed fundamental web development certifications with focus on modern standards.</p>
+<a class="text-energy-orange font-label-caps text-label-caps hover:underline" href="#">VIEW CERTIFICATE →</a>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap px-10 md:px-margin-desktop">
+<div class="text-center mb-20">
+<span class="font-label-code text-label-code text-energy-orange">04 // KINETIC GALLERY</span>
+<h2 class="font-headline-lg text-headline-lg mt-4">Frozen Moments of Motion</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="aspect-square overflow-hidden border border-white/5 group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A dramatic high-contrast black and white photograph of a dancer performing a sharp, angular move. The dancer's silhouette is outlined by a strong rim light. The background is pitch black, creating a sense of intense focus and minimalist power. High quality professional photography with deep blacks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1Gt-EHZfZW5fuYAEBq_vrP4Xn9NNcsUUiDn5gl-PrzpelZAL3mp1TsabD__FsDZA-3JuFNg7J-N97TVu063x96Qz_rwzNV1uiLdjwmxGjCbnsRbrVAUtG1FGkiP0gY_NLE1iolJ7Ni90nRf8p7fAM2KFYzxr8pEnxHWvQHGTUMPTetccmqpUZ9Xl39ZHxRGluqaZlgKlYhPbB2qETyt_UJd8KU3ZTX6cOTD-RcWS1J_SuptFPA1IlZg"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square overflow-hidden border border-white/5 group relative md:mt-12">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A vibrant color photograph of a dancer in a mid-spin motion, with light trails following her hands. The color palette is dominated by electric purple and energy orange neon lights. The environment is an industrial warehouse, providing a gritty, modern contrast to the fluid movement of the dance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSJsia07PEXyTQ9m7mF8mQVrD7_YfLgy8LQEJ0nLEhJXVArPScOdO28GRuDdVdVOtIBFsvA8uDMc1dhtd0uCuzsdJTgZj8_MQwNkOg3kL6odA0iMoi7IKY-292yLPoKINFnXFgtVnbHV5usNzSxw_Vzcoae9CeyL6X7jq8bUthDJ7RGzY1hjHy0a4flgjJTuq3hVXYpLSusIGigvbbVupZEp5TkayXJlQJr9lE0_obeV9-bhAnACp0wA"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square overflow-hidden border border-white/5 group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A peaceful portrait of a dancer in a quiet moment of preparation, stretching in a pool of soft natural light in a dark studio. The lighting creates gentle gradients on her skin and dance wear. The style is soft yet disciplined, capturing the inner focus required before a performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNeG-OyloJaOjq3GXgWQjgUh_l9b2ilSgiEcJutQcnBgFXw845HsPpGeNEij8QpvLdUPHhT0JK1pF1oiU3RQ1IiXFLRXFY4qSV4SCiXMadR6Kb3t68T68jq4s83QFX33jS0NGc-hKzHNjRK3eZEXelL41tdi1LImewd51stNzXTpe4kbaMzyOVWcrsSOtaD1bjnRwh-mzfY_1sug-CJqrclltMncC4KjkxUAiBwBVkFwnamHCmcg9ojg"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square overflow-hidden border border-white/5 group relative md:-mt-12">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Action shot of a group of contemporary dancers in a synchronized formation. The lighting is theatrical, with overhead spots creating dramatic pools of light on the dark stage. The motion is captured with a slight blur to convey the energy of the group choreography. Professional performance photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf-VN1VZdZphnWJqKAMpRX1op5O8UheJ693IEJgtjdkwGMEyMWCB40BpJBnmKMSX3qVe54Y1aZtE5eMuNDbgH2df2Vhhh--wHCIdAtsj0QqFw7Jzf2Z2CB8Qt53S4UIETvfTtrGfynoHkjwaS84yWCms5A5pGEG85nCRUQaIxH5eWxE3LZS8xnu2qoxBY6v_YG5qbv35Zz9vH9de-_ZTQGRdRWC_wK0mN_18l6vHH2i6kYK77QDTGUxw"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square overflow-hidden border border-white/5 group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of a dancer's feet in professional dance shoes, standing in a position that shows extreme strength and poise. The background is a worn wooden floor in a dark studio. The lighting is low and warm, highlighting the texture of the wood and the materials of the shoes. Cinematic and artistic focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn9vJnlbUDo-11jfCrTFMqWCqyKnXSwiXUAC8AuF5qt0G4qhNK7Eg85NVPJfRDKZOZoTPhnxEs6JFbfUtZkUXOvF4d3ZCYilV53ZfrKo4BcUIji_zzWh3hWwBKX1BVAhFjwpBWSHzEm1can49j1o8bFDo92WrwZXnZItuv3-UQyVDKazeChsITgZ6PahIolNQZdjglRNvlW0rF9n-uNhm9RVgQYEWCaK7oWWyL73cdfPIUHpuGZ7oJnA"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="aspect-square overflow-hidden border border-white/5 group relative md:mt-12">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A wide-angle shot of a single dancer in the middle of a vast, empty architectural space with modern concrete walls. The dancer is a small but powerful figure against the massive scale of the building. Lighting is natural and atmospheric, streaming through a skylight. A blend of modern architecture and fluid human expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAUFuiTkTIX8jTwRlPSjrvNMMFc5T5kxAch1LRTLLLma1v2jt0gRTO_ATU8FsS-lvLDBHDzsVY6k2chkKUppzxhkGxPlfMRSzdt0hwKLkHp4IM0KLlz82yrmlMqynzGrkuIwUiGkHP4cfhSUI_onfqJ4pVaxAYNqwVLpuCX_8ZT1PsJsmK-VV7DQXPeFAYAKel6lch5gX50vzShNfQ_ou6MuA7rc_6yMqByc4Vq8w_-FZKS0bahWq9qw"/>
+<div class="absolute inset-0 bg-energy-orange/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-10 md:px-margin-desktop bg-energy-orange text-background text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-10">
+
+</div>
+<div class="relative z-10">
+<h2 class="font-headline-xl text-headline-xl mb-12">Ready to choreograph something amazing together?</h2>
+<div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+<a class="bg-background text-white px-12 py-6 font-headline-md font-bold kinetic-hover inline-block" href="mailto:contact@hgrahmani.com">Contact Me</a>
+<a class="border-2 border-background px-12 py-6 font-headline-md font-bold kinetic-hover inline-block" href="#">Follow the Journey</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-20 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-headline-md text-headline-md text-energy-orange mb-4">HG.RAHMANI</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm text-center md:text-left opacity-80">
+                    © 2024 Hosiana Gita Rahmani. Built with Rhythm &amp; Logic.
+                </p>
+</div>
+<div class="flex gap-12 font-body-md text-body-md text-primary">
+<a class="text-on-surface-variant hover:text-energy-orange underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-energy-orange underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-energy-orange underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-energy-orange underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and effects
+        document.addEventListener('DOMContentLoaded', () => {
+            // Header scroll effect
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    nav.classList.add('h-16', 'shadow-2xl');
+                    nav.classList.remove('h-20');
+                } else {
+                    nav.classList.add('h-20');
+                    nav.classList.remove('h-16', 'shadow-2xl');
+                }
+            });
+
+            // Parallax effect for cards
+            const kineticCards = document.querySelectorAll('.kinetic-hover');
+            window.addEventListener('mousemove', (e) => {
+                const mouseX = e.clientX;
+                const mouseY = e.clientY;
+                
+                kineticCards.forEach(card => {
+                    const rect = card.getBoundingClientRect();
+                    const cardX = rect.left + rect.width / 2;
+                    const cardY = rect.top + rect.height / 2;
+                    
+                    const angleX = (cardY - mouseY) / 50;
+                    const angleY = (mouseX - cardX) / 50;
+                    
+                    if (Math.abs(angleX) < 10 && Math.abs(angleY) < 10) {
+                        // card.style.transform = `perspective(1000px) rotateX(${angleX}deg) rotateY(${angleY}deg)`;
+                    }
+                });
+            });
+
+            // Music progress simulation
+            const musicBar = document.getElementById('music-progress');
+            let progress = 65;
+            setInterval(() => {
+                progress += (Math.random() - 0.5) * 0.5;
+                if (progress > 95) progress = 95;
+                if (progress < 40) progress = 40;
+                musicBar.style.width = `${progress}%`;
+            }, 1000);
+        });
+    </script>
+</body></html>
